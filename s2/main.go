@@ -46,6 +46,9 @@ func isAlphabeticPalindrome(code string) bool {
     return true
 }
 
+
+ 
+
 func main() {
     reader := bufio.NewReaderSize(os.Stdin, 16 * 1024 * 1024)
 
